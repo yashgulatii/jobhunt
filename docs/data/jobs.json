@@ -82295,5 +82295,29 @@
     "reasons": [
       "Focus on cloud vulnerability management and exposure remediation aligns with application security engineering; company and description appear genuine"
     ]
+  },
+  {
+    "source": "jooble",
+    "title": "Remote Online Casino Experience Tester",
+    "company": "Little Wheel",
+    "location": "Howell, MI",
+    "url": "https://jooble.org/jdp/-4433433693044992483",
+    "description": "Join Our Team as a Website Tester at Little Wheel Little Wheel is a gambling technology company focused on researching and building products that put players first. We are currently hiring Website Testers across Michigan, New Jersey, Pennsylvania, and West Virginia...",
+    "salary_min": null,
+    "salary_max": null,
+    "posted": "2026-11-18T00:00:00.0000000",
+    "key": "b74dcba6218e3dc2",
+    "candidate_role_id": "qa-engineer",
+    "candidate_role_title": "QA / Test Engineer",
+    "candidate_category": "adjacent",
+    "role_id": "qa-engineer",
+    "role_title": "QA / Test Engineer",
+    "category": "adjacent",
+    "role_confirmed": true,
+    "matched_query": "SDET",
+    "fetched_at": "2026-12-13T23:34:22.269598+00:00",
+    "score": 45,
+    "verdict": "use caution",
+    "reasons": []
   }
 ]
