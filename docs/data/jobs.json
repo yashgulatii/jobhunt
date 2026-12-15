@@ -83494,5 +83494,59 @@
     "reasons": [
       "Clear sysadmin responsibilities, specific company, realistic expectations for a fresher"
     ]
+  },
+  {
+    "source": "jooble",
+    "title": "MI, NJ, PA & WV Residents: Remote Website Tester, $25/hr",
+    "company": "Little Wheel",
+    "location": "Chelsea, MI",
+    "url": "https://jooble.org/jdp/9084853641573676309",
+    "description": "Join Our Team as a Website Tester at Little Wheel Little Wheel is a gambling technology company focused on researching and building products that put players first. We are currently hiring Website Testers across Michigan, New Jersey, Pennsylvania, and West Virginia...",
+    "salary_min": null,
+    "salary_max": null,
+    "posted": "2026-12-13T00:00:00.0000000",
+    "key": "308e03ae1107891f",
+    "candidate_role_id": "vapt",
+    "candidate_role_title": "VAPT / Pentester",
+    "candidate_category": "core",
+    "role_id": "qa-engineer",
+    "role_title": "QA / Test Engineer",
+    "category": "adjacent",
+    "role_confirmed": true,
+    "matched_query": "Ethical Hacker",
+    "fetched_at": "2026-12-15T23:54:35.590703+00:00",
+    "score": 80,
+    "verdict": "likely legitimate",
+    "reasons": [
+      "Remote website tester aligns with QA/testing; company appears real and pay is reasonable"
+    ]
+  },
+  {
+    "source": "jooble",
+    "title": "MI, NJ, PA & WV Residents: Remote Website Tester, $25/hr",
+    "company": "Little Wheel",
+    "location": "Fowlerville, MI",
+    "url": "https://jooble.org/jdp/-6912044732241085667",
+    "description": "Join Our Team as a Website Tester at Little Wheel Little Wheel is a gambling technology company focused on researching and building products that put players first. We are currently hiring Website Testers across Michigan, New Jersey, Pennsylvania, and West Virginia...",
+    "salary_min": null,
+    "salary_max": null,
+    "posted": "2026-12-13T00:00:00.0000000",
+    "key": "484c9db8452e05ea",
+    "candidate_role_id": "qa-engineer",
+    "candidate_role_title": "QA / Test Engineer",
+    "candidate_category": "adjacent",
+    "role_id": "qa-engineer",
+    "role_title": "QA / Test Engineer",
+    "category": "adjacent",
+    "role_confirmed": true,
+    "matched_query": "SDET",
+    "fetched_at": "2026-12-15T23:54:46.011968+00:00",
+    "score": 45,
+    "verdict": "use caution",
+    "reasons": [
+      "Website testing role fits QA/tester, but restricted to MI/NJ/PA/WV US residents, not India-eligible",
+      "$25/hr for vague website tester duties is unusually high and duties are underspecified",
+      "Gambling technology company; no clear test-case/SDET engineering scope"
+    ]
   }
 ]
